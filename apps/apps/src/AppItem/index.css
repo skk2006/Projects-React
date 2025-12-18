@@ -1,0 +1,11 @@
+/* Write your CSS here */
+.appimg {
+  width: 130px;
+}
+
+.appcont {
+  display: flex;
+  justify-content: center;
+
+  flex-wrap: wrap;
+}

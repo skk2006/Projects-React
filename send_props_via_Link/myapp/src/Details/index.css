@@ -1,0 +1,25 @@
+.cont {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 11px;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.container {
+  padding: 0px;
+  height: 100vh;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.pic {
+  height: 350px;
+  width: 350px;
+}

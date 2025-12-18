@@ -1,0 +1,64 @@
+.detailscont {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.detailsmini {
+  display: flex;
+  gap: 0px;
+  height: 100%;
+}
+
+.detailsright {
+  padding: 11px;
+  background-color: black;
+  width: 75%;
+  color: white;
+}
+
+.ileft {
+  display: flex;
+  gap: 11px;
+}
+
+.iright {
+  display: flex;
+}
+
+.insidecont {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.d-iconcont {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 5px;
+}
+
+.down {
+  color: white;
+}
+
+.dlogocont {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.dlogo {
+  width: 50px;
+}
+
+.p {
+  text-align: left;
+  margin-left: 8px;
+  width: 95%;
+}
+
+.dtext p {
+  margin: 1px;
+}

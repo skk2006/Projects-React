@@ -1,0 +1,18 @@
+/* Write your CSS here */
+.dcont {
+  background-color: black;
+  height: 80ch;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.lcont {
+  background-color: white;
+  height: 80ch;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

@@ -1,0 +1,127 @@
+.imgcont {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/nxt-watch-banner-bg.png');
+  background-size: cover;
+  width: 95%;
+  height: 30vh;
+}
+
+.homecont {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  height: auto;
+  color: white;
+}
+
+.topimg {
+  width: 150px;
+  height: 50px;
+}
+
+.cont {
+  display: flex;
+  background-color: black;
+  height: calc(110vh - 70px);
+  gap: 5px;
+}
+
+.leftcont {
+  width: 25%;
+  background-color: #181818;
+  padding: 5px;
+  gap: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.rightcont {
+  width: 75%;
+  padding: 11px;
+  color: white;
+  overflow-y: auto;
+}
+
+.h3 {
+  width: 38%;
+}
+
+.crosscont {
+  display: flex;
+  justify-content: space-between;
+}
+
+.inp {
+  width: 30%;
+  background-color: transparent;
+  padding: 3px;
+  color: white;
+}
+
+.cardimg {
+  width: 250px;
+  height: 150px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 250px;
+}
+
+.listcont {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 30px;
+  padding: 20px 0;
+}
+
+.textcont {
+  padding-top: 2px;
+}
+
+.cardlogo {
+  width: 50px;
+  height: 50px;
+  gap: 18px;
+}
+
+.content {
+  display: flex;
+  gap: 5px;
+}
+
+.h6 {
+  margin: 2px;
+  width: 75%;
+}
+
+.content p {
+  margin: 1px;
+  font-size: 8px;
+  color: grey;
+}
+
+.sub {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+}
+
+.icons {
+  width: 35px;
+}
+
+.appscont {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 6px;
+}
+
+.app {
+  width: 60px;
+}

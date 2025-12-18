@@ -1,0 +1,112 @@
+.header {
+  background-color: #2c0e3a;
+  display: flex;
+  align-items: center;
+  padding: 11px;
+  justify-content: space-between;
+  color: white;
+}
+
+.logo {
+  height: 70px;
+  width: auto;
+}
+
+.right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.clock {
+  height: 38px;
+  width: auto;
+}
+
+.minicont {
+  height: auto;
+  width: 100%;
+  padding: 11px;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/match-game-bg.png');
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.t-butt {
+  background-color: transparent;
+  color: white;
+  margin: 11px;
+  border-style: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.app-ul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style-type: none;
+  margin: 5px;
+  width: 75%;
+  justify-content: center;
+  align-items: center;
+}
+
+.pics {
+  height: 100px;
+  width: 100px;
+  gap: 15px;
+  margin: 15px;
+}
+
+.picbutton {
+  background-color: transparent;
+  border-style: none;
+  cursor: pointer;
+}
+
+.mainimg {
+  height: 300px;
+  width: 300px;
+}
+
+.wincont {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/match-game-score-card-lg-bg.png');
+  /* 🔄 use large bg instead of small */
+  background-size: cover;
+  height: 80vh; /* make it taller */
+  width: 80%; /* make it wider */
+  margin: auto; /* center horizontally */
+  display: flex;
+  justify-content: center; /* center vertically */
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+  text-align: center;
+  gap: 20px; /* equal spacing between items */
+  border-radius: 12px; /* smooth edges */
+}
+
+.cup {
+  height: 180px; /* bigger trophy */
+  width: auto;
+}
+
+.wincont h1 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #fff;
+  margin: 0;
+}
+
+.again {
+  background-color: #ffce00;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+}

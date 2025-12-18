@@ -1,0 +1,114 @@
+/* Write your CSS here */
+.cont {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.minicard {
+  height: 95vh;
+  width: 85%;
+}
+
+.card1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.c {
+  display: flex;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+}
+
+.card {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/money-manager/money-manager-bg.png');
+  background-size: cover;
+  width: auto;
+  height: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 15px;
+  overflow: auto;
+}
+
+.pic {
+  width: 80px;
+  height: 60px;
+}
+
+.c {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 5px;
+  background-color: #84cc16;
+  padding: 18px;
+  height: 100px;
+  font-size: 12px;
+  width: auto;
+}
+
+.c1 {
+  display: flex;
+  font-size: 12px;
+  justify-content: center;
+  align-items: center;
+  margin: 5px;
+  background-color: #cffafe;
+  border-radius: 15px;
+  padding: 18px;
+  height: 100px;
+  width: auto;
+}
+
+.c2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+  margin: 5px;
+  background-color: #7c3aed;
+  padding: 18px;
+  height: 100px;
+  width: auto;
+}
+
+.t {
+  display: flex;
+  border: 2px solid black;
+  justify-content: center;
+  flex-direction: column;
+  width: 300px;
+  padding: 15px;
+}
+
+.fromcont {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px;
+}
+
+.inp {
+  width: 150px;
+}
+
+.ul {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid black;
+  width: auto;
+}
+
+.title {
+  text-align: center;
+}

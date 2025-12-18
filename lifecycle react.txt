@@ -1,0 +1,98 @@
+CODE : 
+counter.js
+
+
+
+import {Component} from 'react'
+
+class Counter extends Component {
+  componentWillUnmount() {
+    console.log('Component is unmounted')
+  }
+
+  render() {
+    const {count} = this.props
+    return <h1>{count}</h1>
+  }
+}
+
+export default Counter
+_____________________________________________________
+app.js
+
+
+
+import {Component} from 'react'
+
+class Counter extends Component {
+  componentWillUnmount() {
+    console.log('Component is unmounted')
+  }
+
+  render() {
+    const {count} = this.props
+    return <h1>{count}</h1>
+  }
+}
+
+export default Counter
+____________________________________________________________________
+
+✅ Earlier I said:
+
+"componentWillUnmount is called only when the component is unmounted."
+
+This statement is 100% correct.
+
+But the misunderstanding happened here:
+
+❗ You thought:
+
+“Unmount is something I have to call manually.”
+
+But in React unmounting happens automatically whenever a component is removed from the UI.
+
+You do not call unmount manually.
+React calls it for you.
+
+🧠 Think of it like this
+✔ You REMOVE a component in JSX →
+✔ React UNMOUNTS it →
+✔ React AUTOMATICALLY calls componentWillUnmount()
+
+You never call the function directly.
+
+🔥 Key Point
+➤ You trigger unmounting
+➤ React executes componentWillUnmount
+🟦 In your example:
+{count > 0 ? <Counter /> : null}
+
+
+When count becomes 0, <Counter /> is no longer present in JSX.
+
+So React says:
+
+“Oh, this component is removed. Time to unmount it!”
+
+Then React automatically runs:
+
+componentWillUnmount()
+
+🟢 Let's connect everything:
+❌ You do NOT call unmount
+✔ React calls unmount
+✔ React decides when to call it
+✔ It only happens when the component disappears
+
+So the original statement remains correct:
+
+“componentWillUnmount runs only when the component is unmounted.”
+
+But YOU are not calling it.
+React is calling it.
+
+🎉 FINAL EXPLANATION (Super simple)
+Your action	What React does
+You change state so that <Counter /> is removed	React unmounts it
+React unmounts it	React automatically calls componentWillUnmount()

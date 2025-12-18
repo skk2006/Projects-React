@@ -1,0 +1,23 @@
+/* Write your CSS here */
+.s-pic {
+  width: 30px;
+  height: 30px;
+}
+
+.inpcont {
+  display: flex;
+}
+
+.cont {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}

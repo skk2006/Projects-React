@@ -1,0 +1,48 @@
+/* Write your CSS here */
+.cont {
+  background-color: #cffcf1;
+  height: 100vh;
+  width: 100%;
+  padding: 11px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.mini {
+  display: flex;
+}
+
+.buttoncont {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pausecont {
+  display: flex;
+}
+
+.piccont {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/digital-timer-elapsed-bg.png');
+  background-size: cover;
+  width: 300px;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 11px;
+}
+
+.icon {
+  width: 21px;
+  height: 21px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 300px;
+  width: 100px;
+  height: 100px;
+}

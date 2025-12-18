@@ -1,0 +1,56 @@
+.headercont {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 11px;
+  margin: 0px;
+  background-color: #181818;
+  color: white;
+}
+
+.others {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 21px;
+}
+
+.logo-pic {
+  width: 150px;
+}
+
+.profile {
+  width: 30px;
+  background-color: transparent;
+  margin: 0px;
+  border: 0px;
+}
+
+.logoutbutt {
+  background-color: transparent;
+  width: 80px;
+  height: 40px;
+  margin: 0px;
+  color: white;
+  border: 2px solid white;
+  cursor: pointer;
+}
+
+.theme {
+  height: 40px;
+  width: 60px;
+  background-color: transparent;
+  border: 2px solid white;
+  margin: 0px;
+  color: white;
+}
+
+.profilebutt {
+  height: 40px;
+  width: 60px;
+  background-color: transparent;
+  border: 0px;
+  margin: 0px;
+  color: white;
+  cursor: pointer;
+}

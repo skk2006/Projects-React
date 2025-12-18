@@ -1,0 +1,28 @@
+.cont {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 11px;
+  height: auto;
+  width: auto;
+}
+
+.mini {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  background-color: white;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  padding: 21px;
+}
+
+.login {
+  height: 300px;
+  max-width: 50%;
+}
+
+.logo {
+  width: 200px;
+  height: 60px;
+}

@@ -1,0 +1,75 @@
+.minicont {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  background-color: #152850;
+  height: auto;
+  width: 100%;
+}
+
+.musiccont {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/music-playlist/music-playlist-Edsheeran-bg.png');
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  height: 300px;
+  width: 100%;
+  color: white;
+  padding: 15px;
+}
+
+.searchcont {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px;
+}
+
+.s {
+  color: white;
+  font-weight: bold;
+  font-size: 25px;
+}
+
+.piccont {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 15px;
+  gap: 18px;
+}
+
+.textcont {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.pic {
+  height: 150px;
+  width: 150px;
+}
+
+.playlistcont {
+  display: flex;
+  justify-content: space-between;
+  color: white;
+}
+
+.delcont {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 15px;
+  color: white;
+}
+
+.null {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

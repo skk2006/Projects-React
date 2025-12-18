@@ -1,0 +1,168 @@
+.cont {
+  background-color: #c3caea;
+  height: 300vh;
+  width: 100%;
+  padding: 11px;
+  color: white;
+}
+
+.logo {
+  padding: 11px;
+  width: 150px;
+  margin: 15px;
+}
+
+.card {
+  background-color: #5763a5;
+  height: 50vh;
+  width: 75%;
+  margin: 15px;
+  padding: 18px;
+  display: flex;
+  font-size: 8px;
+  justify-content: space-between;
+}
+
+.cardin {
+  padding: 18px;
+  width: 60vh;
+  height: auto;
+  display: flex;
+  justify-content: space-between;
+  background-color: #454f84;
+}
+
+.passpic {
+  width: 300px;
+}
+
+.inp {
+  width: 131px;
+}
+
+.formcont {
+  display: flex;
+  flex-direction: column;
+}
+
+.butt {
+  width: 50px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  gap: 200px;
+  align-items: flex-start;
+}
+
+.boxcont {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.searchcont {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.icon {
+  width: 21px;
+  padding: 5px;
+  height: auto;
+  background-color: white;
+  margin: 0px;
+}
+
+.card1 {
+  background-color: #5763a5;
+  height: 50vh;
+  width: 75%;
+  margin: 15px;
+  padding: 18px;
+  font-size: 12px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  padding: 11px;
+}
+
+.tcard {
+  font-size: 6px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  background-color: transparent;
+  border-style: 2px solid black;
+}
+
+.delicon {
+  background-color: #5763a5;
+  width: 15px;
+  height: 15px;
+}
+
+.delbutton {
+  background-color: transparent;
+  border: 0px;
+  cursor: pointer;
+}
+
+.li {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 5px;
+  border: 1px solid black;
+  border-radius: 15px;
+  gap: 15px;
+}
+
+.litext {
+  display: flex;
+  flex-direction: column;
+}
+
+.initial {
+  background-color: green;
+  border-radius: 30px;
+  padding: 1px;
+  text-align: center;
+  height: 18px;
+  width: 21px;
+  margin: 4px;
+}
+
+.inputpic {
+  display: flex;
+}
+
+.nopass {
+  width: 200px;
+}
+
+.nopasscont {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hr {
+  width: auto;
+}
+
+.inpcont {
+  display: flex;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.ul {
+  display: flex;
+}

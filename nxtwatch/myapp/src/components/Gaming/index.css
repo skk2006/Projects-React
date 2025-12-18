@@ -1,0 +1,33 @@
+.gamecont {
+  background-color: black;
+  height: auto;
+  color: white;
+}
+
+.gamemini {
+  display: flex;
+  height: calc(110vh - 70px);
+}
+
+.glicont {
+  display: flex;
+  flex-wrap: wrap;
+  overflow-y: auto;
+  height: calc(110vh - 70px);
+  gap: 15px;
+}
+
+.gcont {
+  padding: 11px;
+
+  width: 75%;
+}
+
+.gcardcont {
+  display: flex;
+  flex-direction: column;
+}
+
+.gcard {
+  width: 200px;
+}

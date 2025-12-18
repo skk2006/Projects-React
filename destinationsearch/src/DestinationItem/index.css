@@ -1,0 +1,14 @@
+/* Write your CSS here */
+.li {
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 41%; {/* 2 img per row */}
+}
+
+.img {
+  width: 180px;
+  height: 180px;
+}

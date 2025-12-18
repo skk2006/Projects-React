@@ -1,0 +1,26 @@
+.cont {
+  display: flex;
+  flex-direction: column;
+}
+
+.card {
+  display: flex;
+  padding: 15px;
+  justify-content: space-around;
+  align-items: flex-start;
+}
+
+.text {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 15px;
+  width: 600px;
+}
+
+.pic {
+  width: 400px;
+  height: 400px;
+}
